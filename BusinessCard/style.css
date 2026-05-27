@@ -1,0 +1,65 @@
+@font-face {
+    font-family: "oulrise-trial.regular";
+    src: url("font/soulrise-trial.regular.otf") ;
+}
+body{
+    margin: 20px;    
+}
+
+.profile {
+    width: 120px;
+    border-radius: 20px;
+}
+
+.profile:hover {
+    box-shadow: 0 0 10px #87bba2;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.card{
+    font-family: "oulrise-trial.regular";
+    font-size: 20px;
+    color: #c9e4ca;
+    background-color: #3b6064;
+    border-bottom: 10px solid #364958;
+    border-radius: 10px;
+    padding: 20px;
+    width: 350px;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.card{
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+p{
+    font-size: 15px;
+}
+
+h4{
+    font-size: 18px;
+}
+
+#shadow{
+    width: 350px;
+    background-color: #838383;
+    margin: 0 auto;
+    padding:20px;
+    border-radius: 50%;
+    filter: blur(20px);
+}
+
+
+.border-blue{
+    border: 1px dotted blue;
+}
